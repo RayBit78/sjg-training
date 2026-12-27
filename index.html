@@ -1,81 +1,269 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SJG Training — 60-Second Interactive Electrical Classroom Preview</title>
-  <meta name="description" content="Meet Sloane from SJG Training. A 60-second preview of the interactive electrical classroom: whiteboard handwriting, 2D and 3D animation, live interactive controls, and corporate branding for any course content." />
-  <link rel="canonical" href="https://raybit78.github.io/sjg-training/" />
+  <title>SJG Training | Electrical Classroom Demo, 27 lessons</title>
+  <meta name="description" content="ENG-EMT-001, the SJG Training Electrical Classroom Demo: 27 interactive lessons with whiteboard teaching, 2D and 3D animation and live controls. Any corporate branding, for any course content. Enquire with Sloane." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#004C50" />
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="video.other" />
+  <!-- Open Graph. Absolute URLs point at the intended domain; the site is not live there yet. -->
+  <meta property="og:type" content="website" />
   <meta property="og:site_name" content="SJG Training" />
-  <meta property="og:title" content="SJG Training — 60-Second Interactive Electrical Classroom Preview" />
-  <meta property="og:description" content="Meet Sloane from SJG Training. Whiteboard handwriting, 2D and 3D animation, live interactive controls, and corporate branding for any course content." />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:title" content="SJG Training | Electrical Classroom Demo, 27 lessons" />
+  <meta property="og:description" content="Meet Sloane from SJG Training. 27 interactive electrical lessons with whiteboard teaching, 2D and 3D animation and live controls. Any corporate branding, for any course content." />
   <meta property="og:url" content="https://raybit78.github.io/sjg-training/" />
   <meta property="og:image" content="https://raybit78.github.io/sjg-training/og-preview.jpg" />
   <meta property="og:image:secure_url" content="https://raybit78.github.io/sjg-training/og-preview.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Sloane from SJG Training presenting the interactive electrical classroom" />
-  <meta property="og:video" content="https://raybit78.github.io/sjg-training/sjg-training-promo.mp4" />
-  <meta property="og:video:secure_url" content="https://raybit78.github.io/sjg-training/sjg-training-promo.mp4" />
-  <meta property="og:video:type" content="video/mp4" />
-  <meta property="og:video:width" content="1920" />
-  <meta property="og:video:height" content="1080" />
+  <meta property="og:image:alt" content="Sloane from SJG Training beside a lesson from the Electrical Classroom Demo, with the line: Electrical Classroom Demo, built for apprentices studying UEE30820 Certificate III in Electrotechnology Electrician." />
 
-  <!-- X / Twitter -->
+  <!-- X card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SJG Training — 60-Second Interactive Electrical Classroom Preview" />
-  <meta name="twitter:description" content="Meet Sloane from SJG Training. Whiteboard handwriting, 2D and 3D animation, live interactive controls, and corporate branding for any course content." />
+  <meta name="twitter:title" content="SJG Training | Electrical Classroom Demo, 27 lessons" />
+  <meta name="twitter:description" content="Meet Sloane from SJG Training. 27 interactive electrical lessons with whiteboard teaching, 2D and 3D animation and live controls. Any corporate branding, for any course content." />
   <meta name="twitter:image" content="https://raybit78.github.io/sjg-training/og-preview.jpg" />
-  <meta name="twitter:image:alt" content="Sloane from SJG Training presenting the interactive electrical classroom" />
+  <meta name="twitter:image:alt" content="Sloane from SJG Training beside a lesson from the Electrical Classroom Demo, with the line: Electrical Classroom Demo, built for apprentices studying UEE30820 Certificate III in Electrotechnology Electrician." />
 
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: #004C50;
-      color: #F5F4F0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 16px;
-    }
-    .wrap { width: 100%; max-width: 980px; }
-    header { margin-bottom: 16px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-    h1 { margin: 0; font-size: 20px; font-weight: 600; color: #F5F4F0; }
-    .tag { font-size: 13px; color: #D5B676; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
-    video {
-      width: 100%;
-      border-radius: 12px;
-      background: #0e1415;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.45);
-      border: 1px solid rgba(213,182,118,0.35);
-      display: block;
-    }
-    .foot { margin-top: 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; color: rgba(245,244,240,0.8); }
-    a { color: #D5B676; text-decoration: none; font-weight: 500; }
-    a:hover { text-decoration: underline; }
-  </style>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/CormorantGaramond-Variable.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="assets/fonts/SourceSans3-Variable.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>SJG Training — Interactive Electrical Classroom</h1>
-      <span class="tag">60-Second Preview</span>
-    </header>
-    <video controls playsinline preload="metadata" poster="./og-preview.jpg">
-      <source src="./sjg-training-promo.mp4" type="video/mp4" />
-    </video>
-    <div class="foot">
-      <span>Any corporate branding · Any course content · <a href="mailto:sloane@sjgtraining.com.au">sloane@sjgtraining.com.au</a></span>
-      <a href="./sjg-training-promo.mp4" download>Download MP4 (19.5 MB)</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="#top" aria-label="SJG Training, placeholder logo">
+        <span class="wm"><b>SJG</b> <span>Training</span></span>
+        <span class="placeholder-tag">Placeholder logo</span>
+      </a>
+      <a class="header-link" href="#lessons">27 lessons</a>
     </div>
-  </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: what it is, the proof, the one button -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="label label-gold">ENG-EMT-001 &middot; SJG Training</p>
+          <h1 id="hero-title">Electrical Classroom Demo</h1>
+          <p class="lead">Built for apprentices studying UEE30820 Certificate III in Electrotechnology Electrician</p>
+          <p class="hero-detail">27 interactive lessons with whiteboard teaching, 2D and 3D animation and live controls.</p>
+          <a class="btn btn-gold btn-block" href="mailto:sloane@sjgtraining.com.au?subject=Enquiry%3A%20ENG-EMT-001%20Electrical%20Classroom%20Demo">Enquire with Sloane</a>
+          <p class="btn-note">Opens an email to <a href="mailto:sloane@sjgtraining.com.au">sloane@sjgtraining.com.au</a></p>
+        </div>
+        <div class="hero-media">
+          <div class="media-frame">
+            <video controls playsinline preload="metadata" poster="assets/img/sloane-presenter.jpg" aria-label="SJG Training 60-second preview with Sloane and the interactive electrical classroom">
+              <source src="assets/sjg-training-promo.mp4" type="video/mp4" />
+              Your browser cannot play this video. <a href="assets/sjg-training-promo.mp4">Download the 60-second preview (MP4)</a>.
+            </video>
+          </div>
+          <p class="proof-line"><strong>Watch the 60-second preview.</strong> Sloane presents the interactive electrical classroom.</p>
+        </div>
+      </div>
+      <div class="container">
+        <p class="hero-disclaimer">SJG Training is not a registered training organisation (RTO) and does not issue qualifications or statements of attainment. Not affiliated with or endorsed by TAFE.</p>
+      </div>
+    </section>
+
+    <!-- PROOF: moving 3D lesson clip (Ray's order, 28 Dec 2026, 1:31 AM AEST) -->
+    <section class="band band-ivory clip-band" id="rotating-field" aria-labelledby="clip-title">
+      <div class="container clip-grid">
+        <div class="clip-copy">
+          <p class="label label-teal">LESSON-EM-04 &middot; 3D Machine</p>
+          <h2 id="clip-title">See the rotating magnetic field turn</h2>
+          <p class="lead">Three fixed windings, fed by L1, L2 and L3, build a magnetic field that turns.</p>
+        </div>
+        <figure class="clip-figure">
+          <div class="clip-frame">
+            <video class="clip-video" muted loop playsinline preload="metadata" poster="assets/clip/phase-rhythm-team-poster.jpg" width="720" height="532" aria-label="Phase rhythm team 3D lesson: the stator with L1, L2 and L3 windings and the magnetic field arrows turning">
+              <source src="assets/clip/phase-rhythm-team.mp4" type="video/mp4" />
+              <source src="assets/clip/phase-rhythm-team.webm" type="video/webm" />
+            </video>
+            <picture class="clip-still">
+              <source srcset="assets/clip/phase-rhythm-team-poster.webp" type="image/webp" />
+              <img src="assets/clip/phase-rhythm-team-poster.jpg" width="720" height="532" alt="Phase rhythm team 3D lesson: the stator with L1, L2 and L3 windings and the magnetic field arrows" />
+            </picture>
+          </div>
+          <figcaption>Phase rhythm team, 3D planning lesson: the rotating magnetic field from L1, L2 and L3</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PROOF: real classroom screens -->
+    <section class="band band-ivory" id="inside" aria-labelledby="inside-title">
+      <div class="container split">
+        <div>
+          <p class="label label-teal">Inside the classroom</p>
+          <h2 id="inside-title">Each lesson teaches, works the calculation, then lets you try it</h2>
+          <p class="lead">Every lesson moves through the same four parts: Teach, Calc, 3D and Check. The apprentice turns, slides and plays the model, and the numbers follow what the picture shows.</p>
+          <p>These screens are real captures from the ENG-EMT-001 classroom demo, taken at phone width.</p>
+        </div>
+        <div class="phone-shots">
+          <figure>
+            <img src="assets/img/whiteboard-em-01.png" width="780" height="1688" loading="lazy" alt="Phone screen of the Whiteboard tab in LESSON-EM-01, with handwritten-style notes and drawings titled Current makes a field, showing the field direction around a conductor." />
+            <figcaption><strong>Whiteboard teaching</strong><br />LESSON-EM-01, Current makes a field</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/calc-ac-04.png" width="780" height="1688" loading="lazy" alt="Phone screen of the Calc tab in LESSON-AC-04, showing a worked example that finds the impedance of a series RL circuit step by step, with Show next line and Show all buttons and a Try your own numbers area." />
+            <figcaption><strong>Worked calculation, step by step</strong><br />LESSON-AC-04, Calculate impedance, current and angle</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LESSONS -->
+    <section class="band band-ivory" id="lessons" aria-labelledby="lessons-title" style="padding-top:0">
+      <div class="container">
+        <p class="label label-teal">ENG-EMT-001 lesson list</p>
+        <h2 id="lessons-title">The 27 lessons</h2>
+        <p class="lead">The course runs in teaching order: Module 0, then Part 1, then Part 2.</p>
+        <div class="modules">
+          <div class="module">
+            <h3>Module 0</h3>
+            <p class="mod-sub">Electromagnetism Bridge, 4 lessons</p>
+            <ol>
+              <li><span class="lid">EM-01</span><span>Magnetic flux and the right-hand rules</span></li>
+              <li><span class="lid">EM-02</span><span>Making voltage: Faraday's and Lenz's laws</span></li>
+              <li><span class="lid">EM-03</span><span>Inductance and back-EMF</span></li>
+              <li><span class="lid">EM-04</span><span>Three phase windings build a rotating magnetic field</span></li>
+            </ol>
+          </div>
+          <div class="module">
+            <h3>Part 1</h3>
+            <p class="mod-sub">Low voltage AC circuits, 12 lessons</p>
+            <ol>
+              <li><span class="lid">AC-01</span><span>The AC waveform: peak, RMS, average, period</span></li>
+              <li><span class="lid">AC-02</span><span>Reading AC with instruments and the CRO</span></li>
+              <li><span class="lid">AC-03</span><span>Pure R, L and C in AC circuits</span></li>
+              <li><span class="lid">AC-04</span><span>Series RL, RC and RLC: impedance and phasor triangles</span></li>
+              <li><span class="lid">AC-05</span><span>Parallel and series-parallel RLC circuits</span></li>
+              <li><span class="lid">AC-06</span><span>Resonance and harmonics</span></li>
+              <li><span class="lid">AC-07</span><span>Power, the power triangle and power factor</span></li>
+              <li><span class="lid">AC-08</span><span>Power factor correction</span></li>
+              <li><span class="lid">AC-09</span><span>Three-phase generation, phase sequence, star and delta</span></li>
+              <li><span class="lid">AC-10</span><span>Star-delta interconnected systems and open delta</span></li>
+              <li><span class="lid">AC-11</span><span>Neutral current, unbalanced loads and the MEN system</span></li>
+              <li><span class="lid">AC-12</span><span>Fault-loop impedance and fault protection</span></li>
+            </ol>
+          </div>
+          <div class="module">
+            <h3>Part 2</h3>
+            <p class="mod-sub">AC rotating machines, 11 lessons</p>
+            <ol>
+              <li><span class="lid">MCH-01</span><span>Three-phase induction motor: parts and principle</span></li>
+              <li><span class="lid">MCH-02</span><span>Slip, rotor frequency and the speed-torque curve</span></li>
+              <li><span class="lid">MCH-03</span><span>Wound-rotor induction motors</span></li>
+              <li><span class="lid">MCH-04</span><span>Star and delta terminal connections and reversal</span></li>
+              <li><span class="lid">MCH-05</span><span>Split-phase and capacitor single-phase motors</span></li>
+              <li><span class="lid">MCH-06</span><span>Shaded-pole and universal motors</span></li>
+              <li><span class="lid">MCH-07</span><span>Synchronous machines and alternators</span></li>
+              <li><span class="lid">MCH-08</span><span>Tests before connection: IR, continuity, winding ID</span></li>
+              <li><span class="lid">MCH-09</span><span>Motor protection</span></li>
+              <li><span class="lid">MCH-10</span><span>Efficiency, MEPS and low efficiency</span></li>
+              <li><span class="lid">MCH-11</span><span>Fault finding in AC rotating machines</span></li>
+            </ol>
+          </div>
+        </div>
+        <p class="note">The classroom activities are formative practice. Formal assessment and evidence of workplace performance stay with the learner's registered training organisation.</p>
+      </div>
+    </section>
+
+    <!-- BRANDING -->
+    <section class="band band-teal" id="branding" aria-labelledby="branding-title">
+      <div class="container">
+        <p class="label label-gold">For training providers and employers</p>
+        <h2 id="branding-title" class="brand-line"><em>Any corporate branding,</em> for any course content</h2>
+        <p class="lead">Ask Sloane about putting your organisation's branding on the classroom, or about course content for your team.</p>
+      </div>
+    </section>
+
+    <!-- FREQUENTLY ASKED QUESTIONS -->
+    <section class="band band-ivory" id="questions" aria-labelledby="questions-title">
+      <div class="container">
+        <p class="label label-teal">Questions</p>
+        <h2 id="questions-title">Frequently asked questions</h2>
+        <div class="qa">
+          <details>
+            <summary>What is in the Electrical Classroom Demo?</summary>
+            <p>ENG-EMT-001 has 27 lessons: 4 in Module 0, the Electromagnetism Bridge, 12 in Part 1 on low voltage AC circuits, and 11 in Part 2 on AC rotating machines. Each lesson has Teach, Calc, 3D and Check parts.</p>
+          </details>
+          <details>
+            <summary>Can it carry our branding?</summary>
+            <p>Yes. SJG Training offers any corporate branding, for any course content. Email Sloane to talk about your branding and content.</p>
+          </details>
+          <details>
+            <summary>Does SJG Training issue qualifications?</summary>
+            <p>SJG Training is not a registered training organisation (RTO) and does not issue qualifications or statements of attainment. Not affiliated with or endorsed by TAFE. The activities are formative practice, and formal assessment stays with the learner's registered training organisation.</p>
+          </details>
+          <details>
+            <summary>How do I enquire or buy?</summary>
+            <p>Online checkout is not set up yet. Email Sloane at <a href="mailto:sloane@sjgtraining.com.au?subject=Enquiry%3A%20ENG-EMT-001%20Electrical%20Classroom%20Demo">sloane@sjgtraining.com.au</a> and she will reply with the details.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY -->
+    <section class="band band-teal enquiry" id="enquire" aria-labelledby="enquire-title">
+      <div class="container">
+        <div>
+          <p class="label label-gold">Enquire</p>
+          <h2 id="enquire-title">Talk to Sloane about the classroom demo</h2>
+          <p class="lead">Send an enquiry about ENG-EMT-001, branding or course content.</p>
+        </div>
+        <div>
+          <a class="btn btn-gold" href="mailto:sloane@sjgtraining.com.au?subject=Enquiry%3A%20ENG-EMT-001%20Electrical%20Classroom%20Demo">Enquire with Sloane</a>
+          <p class="btn-note"><a class="contact-chip" href="mailto:sloane@sjgtraining.com.au">sloane@sjgtraining.com.au</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <p class="footer-seal">Powered by SJG Training</p>
+        <p class="small footer-disclaimer">SJG Training is not a registered training organisation (RTO) and does not issue qualifications or statements of attainment. Not affiliated with or endorsed by TAFE.</p>
+        <p class="small">SJG Training is part of SJG AI Pty Ltd. The logo above is a placeholder until the official SJG Training logo is supplied.</p>
+      </div>
+      <div class="right">
+        <p class="pow-mark">Verified &middot; SJG Proof of Work</p>
+        <p class="small">Local preview, 28 December 2026. Not live.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var v = document.querySelector('.clip-video');
+      if (!v) return;
+      var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+      function showStill() {
+        v.style.display = 'none';
+        var s = document.querySelector('.clip-still');
+        if (s) s.style.display = 'block';
+      }
+      function apply() {
+        if (mq.matches) { v.autoplay = false; v.pause(); }
+        else {
+          // Do not set v.autoplay here: the browser's own autoplay would ignore a blocked play() and hide the poster.
+          var p = v.play();
+          if (p && p.catch) p.catch(function () { /* Autoplay blocked: the poster stays visible until the clip plays. */ });
+        }
+      }
+      /* If the clip cannot load or decode, show the still poster instead of a blank box. */
+      v.addEventListener('error', showStill);
+      apply();
+      if (mq.addEventListener) mq.addEventListener('change', apply);
+    })();
+  </script>
 </body>
 </html>
